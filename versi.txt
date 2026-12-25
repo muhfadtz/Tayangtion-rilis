@@ -1,0 +1,5 @@
+9
+1.0.9
+807038
+7fbea84e569c690af7aabda603106110ededd6bee97b5b7c658b882517df94d4
+Memperbaiki peta yang tampil bolong-bolong saat berpindah atau zoom di jarak jauh.
