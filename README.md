@@ -24,6 +24,7 @@
 - **Peta berdua.** Kelihatan posisi, jarak, dan sisa baterai kalian.
 - **Pin yang punya perasaan.** Ngantuk kalau baterainya mau habis, dan jadi hati kalau kalian sudah dekat.
 - **Cubit pipi.** Kangen? Tahan pinnya, cubit, lalu tunggu dibalas.
+- **Teks dan stiker.** Kabari "OTW" atau kirim peluk. Munculnya di atas pin, dan bisa dibalas langsung dari notifikasi.
 - **Jeda.** Butuh waktu sendiri? Lokasimu berhenti dibagikan sampai kamu nyalakan lagi.
 
 ## Cara pasang
@@ -38,8 +39,8 @@
 
 ## Aman, kan?
 
-- Isi lokasi dikunci di HP, dan hanya HP kalian berdua yang bisa membukanya.
-- Tidak ada riwayat perjalanan. Yang disimpan cuma posisi terakhir.
+- Lokasi, teks, dan stiker dikunci di HP, dan hanya HP kalian berdua yang bisa membukanya.
+- Tidak ada riwayat perjalanan. Yang disimpan cuma posisi terakhir. Teks dan stiker hilang setelah dibalas atau lewat 3 jam.
 - Saat dijeda, pasangan hanya bisa meminta. Kamu yang memutuskan.
 
 <details>
