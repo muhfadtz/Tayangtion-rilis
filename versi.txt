@@ -1,0 +1,5 @@
+10
+1.0.10
+829332
+6d1c8bf660268638a71380754c1352c7f82b5e1b7d6222ececde08c039c7ca96
+Sekarang bisa kirim teks dan stiker, selain cubit pipi. Tahan pin Tayang, lalu pilih. Bisa dibalas langsung dari notifikasi. Update di kedua HP, ya.
